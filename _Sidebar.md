@@ -2,7 +2,7 @@
 
 User Manual
 ---
-  * [What you will need](How-to-start-with-MiSTer)
+  * [What you will need](how-to-start)
   * [Setup Guide OGBA](Setup-GuideOGBA)
   * [Setup Guide GBA-SP](Setup-GuideSP)
   * [Build the Board](BuildShield)
