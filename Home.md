@@ -19,7 +19,7 @@ Features:
 - Has a high-side switch for GBA power controls (IGR).
 - Has eight (8) testpoints on the bottom side for future features.
 
-
+![](https://github.com/ManCloud/GBAHD-Shield/blob/70e5c19cfad0b0e27b5a76708f956da42233bf67/static/wiki/shield_ffcdesc.jpg)
 
 
 
