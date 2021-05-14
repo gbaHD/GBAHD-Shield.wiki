@@ -50,3 +50,13 @@ Copy the stable release link e.g and paste it under "Additional Boards Manager U
 Now we can go to "Tools -> Boards" and search for esp32 and install the repository:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/boardsmanager.JPG)
 
+At this point connect the SEA-Board via USB-C with you computer and turn it on.
+
+Now we choose the correct Board settings to Upload the sketch to the esp32
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/esp32arduino.JPG)
+
+Open the Serial Monitor in ArduinoIDE and change the BAUD-Rate to 115200.
+
+At this point we can compile and upload the sketch to the esp32.
+Keep an eye on the serial monitor, since you need to press the "BOOT"-Button on the SEA-Board to get the ESP into bootloader mode.
+When you've done it the Upload should be visible in the Serial Monitor
