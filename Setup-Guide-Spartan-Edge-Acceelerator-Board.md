@@ -35,6 +35,18 @@ https://github.com/zwenergy/spartan-edge-esp32-boot/
 In the .zip-File we extract the folder with the "01LoadDefaultBitstream.ino"
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/defaultbitstream.JPG)
 
-We open the .ino-file with ArduinoIDE. In the settings of ArduinoIDE we need to add additional boards, since the SEA-Board is not listed by default.
+Now we open the .ino-file with ArduinoIDE. 
+In the settings of ArduinoIDE we need to add additional boards, since the SEA-Board is not listed by default.
+We take the URLs from the SeeedStudio-Wiki:
 
- 
+***
+Stable release link: dl.espressif.com/dl/package_esp32_index.json
+Development release link: dl.espressif.com/dl/package_esp32_dev_index.json
+***
+
+Copy the stable release link e.g and paste it under "Additional Boards Manager URLs:"
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/arduinoideprefs.JPG)
+
+Now we can go to "Tools -> Boards" and search for esp32 and install the repository:
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/boardsmanager.JPG)
+
