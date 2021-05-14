@@ -58,5 +58,17 @@ Now we choose the correct Board settings to Upload the sketch to the esp32
 Open the Serial Monitor in ArduinoIDE and change the BAUD-Rate to 115200.
 
 At this point we can compile and upload the sketch to the esp32.
-Keep an eye on the serial monitor, since you need to press the "BOOT"-Button on the SEA-Board to get the ESP into bootloader mode.
-When you've done it the Upload should be visible in the Serial Monitor
+Keep an eye on the compile and the serial monitor, since you need to press the "BOOT"-Button on the SEA-Board to get the ESP into bootloader mode.
+When you've done it correctly the upload should be visible in the log window and the serial monitor shows you, when the upload is finishied by outputting "run" multiple times
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/sketch1.JPG)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/sketch2.JPG)
+
+The ESP is now programmed - at this point every new firmware updates comes via an default.bit file which is placed on the sd card.
+Nice to know: The Sketch only tells the fpga to look for the default.bit on the sd card to load it.
+
+# Preparing the Spartan Edge Board
+
+You need to solder on the header pins onto the SEA-Board - 2x 10 Pin, 2x 8 Pin, 1x 6 Pin
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_w_pins.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_w_pins_soldered.jpg)
