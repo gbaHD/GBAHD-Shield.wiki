@@ -20,4 +20,4 @@ When everything is hooked up you can connect the hookup board and the displayrib
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield.jpg)
 
 After that put the shield onto the Spartan Board and start it up - you should get display output, sound and should be able to control the game with a snes controller
-![]https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield_1.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield_1.jpg)
