@@ -1,3 +1,5 @@
+# Preparing the SD-Card
+
 First we need to program the Spartan Edge Acceelerator Board (SEA) and create a SD-Card for the config file (default.bit)
 
 We start with the SD-Card:
@@ -15,3 +17,7 @@ and in this folder we put the default.bit file
 
 which we download from zwenergys GitHub:
 https://github.com/zwenergy/gbaHD/tree/master/bitstream
+
+# Programming the Spartan Edge Board
+
+ 
