@@ -65,6 +65,9 @@ When you've done it correctly the upload should be visible in the log window and
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/sketch2.JPG)
 
 The ESP is now programmed - at this point every new firmware updates comes via an default.bit file which is placed on the sd card.
+
+You need to set the Slave-switch to "off".
+
 Nice to know: The Sketch only tells the fpga to look for the default.bit on the sd card to load it.
 
 # Preparing the Spartan Edge Board
@@ -72,3 +75,12 @@ Nice to know: The Sketch only tells the fpga to look for the default.bit on the 
 You need to solder on the header pins onto the SEA-Board - 2x 10 Pin, 2x 8 Pin, 1x 6 Pin
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_w_pins.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_w_pins_soldered.jpg)
+
+At the moment we have to solder a jumper on the underside of the SEA-Board to Provide 3,3v to the FPGA-Pins (The shield uses these pins for 3.3v and 5v)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_3v3_jumper_unpopulated.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_3v3_jumper_poplulated.jpg)
+
+**!!! zwenergy is looking to fix this in software in a future update - it's possible, that the jumper has to be removed when this Firmware is applied !!!**
+
+To provide the Power for the Shield the PWR_MODE-Jumper has to be switched "ON"
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_pwr_mode_on.jpg)
