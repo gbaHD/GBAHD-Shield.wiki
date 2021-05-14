@@ -8,3 +8,8 @@ To start this project you'll need some things:
 
 
 ## 1. Spartan Edge Accelerator Board
+
+The Spartan Edge Accelerator Board is the heart of this whole project. zwenergy did an amazing job with this project and it's getting better every day.
+
+Where to get the Spartan Board?
+ -> The best way to get the board is directly from [Seeedstudio.com](https://www.seeedstudio.com/Spartan-Edge-Accelerator-Board-p-4261.html)
