@@ -15,3 +15,9 @@ We start with preparing the OGBA for the installation. There are optional and re
 * After preparing the ogba we fix the hookup board with doublesided tape onto the CPU and start soldering the TP-Points to the hookup Board
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/obga_hookup_closeup.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/ogba_testpoints.jpg)
+
+When everything is hooked up you can connect the hookup board and the displayribbon with the flex cable with the Shield
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield.jpg)
+
+After that put the shield onto the Spartan Board and start it up - you should get display output, sound and should be able to control the game with a snes controller
+![]https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield_1.jpg)
