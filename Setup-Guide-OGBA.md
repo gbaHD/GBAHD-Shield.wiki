@@ -19,5 +19,8 @@ We start with preparing the OGBA for the installation. There are optional and re
 When everything is hooked up you can connect the hookup board and the displayribbon with the flex cable with the Shield
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield.jpg)
 
+Now you just have to set the PowerJumper on the Shield:
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/shield_power_jumpers.jpg)
+
 After that put the shield onto the Spartan Board and start it up - you should get display output, sound and should be able to control the game with a snes controller
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield_1.jpg)
