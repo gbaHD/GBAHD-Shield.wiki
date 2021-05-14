@@ -8,3 +8,4 @@ User Manual
   * [Setup Guide GBA-SP](Setup-Guide-GBASP)
   * [Build the Board](BuildShield)
   * [Program the Board](ProgramShield)
+  * [jotherippers OGBA & GBA SP Case](GBA and SP Case)
