@@ -3,12 +3,15 @@ Before you start to disassamble your OGBA make sure it can run games! If you had
 We start with preparing the OGBA for the installation. There are optional and required steps:
 
 * remove the crystal from the OGBA Motherboard, since the Spartan generates the clock signal for the OBGA (required)
-
+![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_clock_removed.jpg)
 * desolder the L + R Trigger button (required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_l_r_removed.jpg)
 
-
-* After preparing the GPA SP we fix the hookup board with doublesided tapend start soldering the TP-Points to the hookup Board
-
+* After preparing the GPA SP we fix the hookup board with doublesided tape and start soldering the TP-Points to the hookup Board
+![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_hookupboard.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_tp-points-marks.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/breakout_SP.png)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_soldered.jpg)
 
 When everything is hooked up you can connect the hookup board and the displayribbon with the flex cable with the Shield
 
