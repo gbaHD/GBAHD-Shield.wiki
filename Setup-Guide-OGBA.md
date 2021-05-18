@@ -16,7 +16,7 @@ We start with preparing the OGBA for the installation. There are optional and re
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/obga_hookup_closeup.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/ogba_testpoints.jpg)
 
-* Solder a 2.2KOhm resistor between Bat- and Bat+ - The OGBA needs to deenergize itself when turning it off.
+* Solder a 2.2KOhm resistor between Bat- and Bat+ - The OGBA needs to de energize tself when turning off.
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cb96a0c907a5dbd0d695125e50a403333f6d2a9c/static/wiki/ogba_resistor_bat.JPG)
 
 When everything is hooked up you can connect the hookup board and the displayribbon with the flex cable with the Shield
