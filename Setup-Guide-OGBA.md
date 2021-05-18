@@ -15,6 +15,7 @@ We start with preparing the OGBA for the installation. There are optional and re
 * After preparing the ogba we fix the hookup board with doublesided tape onto the CPU and start soldering the TP-Points to the hookup Board
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/obga_hookup_closeup.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/ogba_testpoints.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/breakout.png)
 
 * Solder a 2.2KOhm resistor between Bat- and Bat+ - The OGBA needs to de energize tself when turning off.
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cb96a0c907a5dbd0d695125e50a403333f6d2a9c/static/wiki/ogba_resistor_bat.JPG)
