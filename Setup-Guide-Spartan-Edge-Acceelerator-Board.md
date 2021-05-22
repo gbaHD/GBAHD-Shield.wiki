@@ -93,3 +93,11 @@ exit status 1
 spartan-edge-esp32-boot.h: No such file or directory`
 
 Try install the Library described under step 1 from this link: [Link](https://github.com/zwenergy/spartan-edge-esp32-boot/blob/master/README.md)
+
+`esptool.py v3.0-dev
+Serial port COM3
+Connecting........_____....._____....._____....._____....._____....._____.....____Beim Hochladen des Sketches ist ein Fehler aufgetreten
+_
+A fatal error occurred: Failed to connect to ESP32: Timed out waiting for packet header`
+
+Try holding the BOOT-Button the whole time, while uploading
