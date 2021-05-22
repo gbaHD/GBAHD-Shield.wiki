@@ -9,7 +9,7 @@ We start with preparing the OGBA for the installation. There are optional and re
 
 * After preparing the GPA SP we fix the hookup board with doublesided tape and start soldering the TP-Points to the hookup Board
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_hookupboard.jpg)
-![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_tp-points-marks.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/af1ffc471813fe70e72707094f20b52e1dbae0b1/static/wiki/sp_tp-points-marks.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/breakout_SP.png)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_soldered.jpg)
 
