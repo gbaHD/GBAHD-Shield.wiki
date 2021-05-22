@@ -9,3 +9,6 @@ Go to JLCPCB.com, upload the gerber file, choose your desired PCB color and qty 
 After some time you'll receive your ordner boards:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f1b4beb75e4f0db0762e85b960b0905e65d98ae2/static/wiki/20210416_front.jpeg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f1b4beb75e4f0db0762e85b960b0905e65d98ae2/static/wiki/20210416_back.jpeg)
+
+At this point you'll need the components.
+All components except for the snes-7-port can be ordered from lcsc.com
