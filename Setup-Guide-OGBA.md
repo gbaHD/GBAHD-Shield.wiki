@@ -28,3 +28,9 @@ Now you just have to set the PowerJumper on the Shield:
 
 After that put the shield onto the Spartan Board and start it up - you should get display output, sound and should be able to control the game with a snes controller
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield_1.jpg)
+
+# Revision specific Mods:
+- AGB-CPU-03 - 2.2K Resistor in the clock-line, when the Power-Switch has been removed bridge the Off-Pins and solder the VCC-Pin directly:
+![](https://github.com/ManCloud/GBAHD-Shield/blob/713e92f47252d0559d5ac367f946a14a4a73bd60/static/wiki/agb-cpu-03_fixes.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/713e92f47252d0559d5ac367f946a14a4a73bd60/static/wiki/agb_cpu_03_clock-res.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/713e92f47252d0559d5ac367f946a14a4a73bd60/static/wiki/agb-cpu-03_power.jpg)
