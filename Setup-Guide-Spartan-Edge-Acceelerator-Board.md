@@ -84,3 +84,12 @@ At the moment we have to solder a jumper on the underside of the SEA-Board to Pr
 
 To provide the Power for the Shield the PWR_MODE-Jumper has to be switched "ON"
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_pwr_mode_on.jpg)
+
+# Tips when you have problems uploading the firmware onto the Spartan Edge
+`01LoadDefaultBitstream:11:37: fatal error: spartan-edge-esp32-boot.h: 
+No such file or directory
+compilation terminated.
+exit status 1
+spartan-edge-esp32-boot.h: No such file or directory`
+
+Try install the Library described under step 1 from this link: [Link](https://github.com/zwenergy/spartan-edge-esp32-boot/blob/master/README.md)
