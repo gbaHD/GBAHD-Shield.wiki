@@ -3,7 +3,7 @@ You'll find them on thingiverse with all the needed extras e.g. switches etc.
 
 [SP Case on Thingiverse](https://www.thingiverse.com/thing:4845953)
 
-**Before you begin check the [Setup Guide GBA-SP](Setup-Guide-GBASP) site with it's optional steps using this case!**
+**Before you begin check the [Setup Guide GBA-SP](Setup-Guide-GBASP) site with it's optional steps when using this case!**
 
 The case has 4 main pieces:
 - Top
