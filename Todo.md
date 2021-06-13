@@ -1,2 +1,1 @@
-- Reset-Button-Position on ogba and sp
-- Sound over 3,5mm jack on ogba and sp
+- recheck the wiki
