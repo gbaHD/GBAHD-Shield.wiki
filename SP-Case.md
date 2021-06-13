@@ -1,3 +1,8 @@
+jotheripper has done an amazing job in designing this cases.
+You'll find them on thingiverse with all the needed extras e.g. switches etc.
+
+[OGBA Case on Thingiverse](https://www.thingiverse.com/thing:4845953)
+
 The case has 4 main pieces:
 - Top
 - Bottom
