@@ -8,5 +8,6 @@ User Manual
   * [Setup Guide GBA-SP](Setup-Guide-GBASP)
   * [Build the Board](BuildShield)
   * [Program the Board](ProgramShield)
-  * [jotheripppers OGBA & SP Case](OGBA-SP-Case)
+  * [jotheripppers OGBA Case](OGBA-Case)
+  * [jotheripppers SP Case](SP-Case)
   * [ToDo](Todo)
