@@ -10,6 +10,8 @@ We start with preparing the OGBA for the installation. There are optional and re
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f77a1f85b0cdf958e457c0a3c7032e61dc9f0ef6/static/wiki/case_sp/sp_charging-port-removed.jpg)
 * desolder the volume-slider with hot air e.g.(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f77a1f85b0cdf958e457c0a3c7032e61dc9f0ef6/static/wiki/case_sp/sp_volumeslider_removed.jpg)
+* bridge the P35-Testpoint to GND to enable the 3.5mm audio output(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/634654185879fcbda60d06f37ea7861997ab5249/static/wiki/case_sp/p35-gnd-audio.jpg)
 
 * After preparing the GPA SP we fix the hookup board with doublesided tape and start soldering the TP-Points to the hookup Board
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_hookupboard.jpg)
