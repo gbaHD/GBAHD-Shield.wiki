@@ -43,7 +43,7 @@ When everything works as expected we can close the case.
 
 Start with the Cartridgeflap:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/62fe65e353548da0ebdd4d19bdc627aeb9af1e06/static/wiki/case_sp/case0_flap.jpg)
-![](https://github.com/ManCloud/GBAHD-Shield/blob/53c6fbcc655292420369054cf8e26e9efff73eb2/static/wiki/case_sp/case_flap.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/634654185879fcbda60d06f37ea7861997ab5249/static/wiki/case_sp/case_flap.jpg)
 
 Put the top on:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/62fe65e353548da0ebdd4d19bdc627aeb9af1e06/static/wiki/case_sp/case0_top.jpg)
