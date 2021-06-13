@@ -1,3 +1,7 @@
+jotheripper has done an amazing job in designing this cases.
+You'll find them on thingiverse with all the needed extras e.g. switches etc.
+
+
 The case has 5 main pieces:
 - Top
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/b732c24198f773f5dadb92dd98b0563e2f4e3d67/static/wiki/case_ogba/obga_top.jpg)
