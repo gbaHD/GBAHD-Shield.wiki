@@ -54,3 +54,5 @@ Put the bottom on, but make sure the SD Card is **NOT** inserted. Otherwise you 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/62fe65e353548da0ebdd4d19bdc627aeb9af1e06/static/wiki/case_sp/case_finished_bottim.jpg)
 
 You can add some rubber feet if you want to.
+
+Put the SD Card into the Spartan Edge Board and enjoy your finished gbaHD-Build
