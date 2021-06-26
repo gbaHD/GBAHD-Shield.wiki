@@ -100,6 +100,8 @@ spartan-edge-esp32-boot.h: No such file or directory`
 
 Try install the Library described under step 1 from this link: [Link](https://github.com/zwenergy/spartan-edge-esp32-boot/blob/master/README.md)
 
+OR: Attach the spartan-edge-esp32-boot-master.zip it over "Sketch -> Include Library -> Add .zip-File" 
+
 #2:
 `esptool.py v3.0-dev
 Serial port COM3
