@@ -31,3 +31,8 @@ After that put the shield onto the Spartan Board and start it up - you should ge
 # Revision specific Mods:
 - AGS-CPU-30 - 1K Resistor between Bat- and Bat+
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/27177f57f905afb5b175c6ebfbd617c38582f9a0/static/wiki/GBA-SP-C-AGS-CPU-30.jpeg)
+
+- AGT-ECPU-01 - CK1 is not present on this Board (let me know if you find it ;) )
+Use one of the Clock-Pads from the other Board-Side:
+
+
