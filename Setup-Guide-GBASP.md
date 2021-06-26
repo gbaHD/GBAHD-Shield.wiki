@@ -34,6 +34,7 @@ After that put the shield onto the Spartan Board and start it up - you should ge
 
 - AGT-ECPU-01 - CK1 is not present on this Board (let me know if you find it ;) )
 Use one of the Clock-Pads from the other Board-Side:
+
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/1d87af053073d856d89c73a0bd791e915e3018b7/static/wiki/GBA_HD_2.jpg)
 
 
