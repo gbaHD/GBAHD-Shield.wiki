@@ -110,3 +110,8 @@ _
 A fatal error occurred: Failed to connect to ESP32: Timed out waiting for packet header`
 
 Try holding the BOOT-Button the whole time, while uploading
+
+#3: 
+if you need driver try using these:
+https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers
+
