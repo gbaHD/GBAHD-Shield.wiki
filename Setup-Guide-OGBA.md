@@ -26,6 +26,9 @@ When everything is hooked up you can connect the hookup board and the displayrib
 **Make sure the contacts on the OGBA-Flex-Side points upwards!**
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/1525340b69f3474e08db3bbcf215810a973c4153/static/wiki/ogba_flex-ori.jpg)
 
+On the Shield-Side the blue tabs faces up all the time
+![](https://github.com/ManCloud/GBAHD-Shield/blob/1525340b69f3474e08db3bbcf215810a973c4153/static/wiki/shield_flex-ori.jpg)
+
 Now you just have to set the PowerJumper on the Shield:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/shield_power_jumpers.jpg)
 
