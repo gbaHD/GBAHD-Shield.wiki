@@ -22,6 +22,8 @@ We start with preparing the OGBA for the installation. There are optional and re
 
 When everything is hooked up you can connect the hookup board and the displayribbon with the flex cable with the Shield
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield.jpg)
+
+**Make sure the contacts on the OGBA-Flex-Side points upwards!**
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/1525340b69f3474e08db3bbcf215810a973c4153/static/wiki/ogba_flex-ori.jpg)
 
 Now you just have to set the PowerJumper on the Shield:
