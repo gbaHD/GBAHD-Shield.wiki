@@ -22,7 +22,7 @@ We start with preparing the OGBA for the installation. There are optional and re
 
 When everything is hooked up you can connect the hookup board and the displayribbon with the flex cable with the Shield
 
-**Make sure the contacts on the SP-Flex-Side display connector point upwards!**
+**Make sure the contacts on the SP-Flex-Side display connector point upwards, while the Hookupboard-Flex ribbon blue tab faces up**
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/1525340b69f3474e08db3bbcf215810a973c4153/static/wiki/sp_flex-ori.jpg)
 
 
