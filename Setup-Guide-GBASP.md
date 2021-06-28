@@ -25,6 +25,8 @@ When everything is hooked up you can connect the hookup board and the displayrib
 **Make sure the contacts on the SP-Flex-Side display connector point upwards, while the Hookupboard-Flex ribbons blue tab faces up**
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/1525340b69f3474e08db3bbcf215810a973c4153/static/wiki/sp_flex-ori.jpg)
 
+On the Shield-Side the blue tabs faces up all the time
+![](https://github.com/ManCloud/GBAHD-Shield/blob/1525340b69f3474e08db3bbcf215810a973c4153/static/wiki/shield_flex-ori.jpg)
 
 
 
