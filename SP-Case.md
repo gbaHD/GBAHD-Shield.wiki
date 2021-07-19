@@ -6,7 +6,8 @@ You'll find them on thingiverse with all the needed extras e.g. switches etc.
 **Before you begin check the [Setup Guide GBA-SP](Setup-Guide-GBASP) site with it's optional steps when using this case!**
 
 jotheripper made an video, where he shows how to get the spartan in the case and close up the case.
-[youtube.com](https://www.youtube.com/watch?v=UxeKdN7L_SY)
+[![jotheripper's youtube video](https://img.youtube.com/vi/UxeKdN7L_SY/0.jpg)](https://www.youtube.com/watch?v=UxeKdN7L_SY)
+
 
 The case has 4 main pieces:
 - Top
