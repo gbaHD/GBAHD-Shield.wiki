@@ -3,7 +3,9 @@ Before you start to disassamble your OGBA make sure it can run games! If you had
 We start with preparing the OGBA for the installation. There are optional and required steps:
 
 * remove the crystal from the SP Motherboard with hot air e.g., since the Spartan generates the clock signal for the OBGA (required)
+
 You can heat up the legs on the side with a soldering iron and gently remove the crystal. Take care not to remove surrounding components.
+On some crystals you can take the lid of and remove the components from the inside.
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_clock_removed.jpg)
 * desolder the L + R Trigger button (required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_l_r_removed.jpg)
