@@ -3,7 +3,7 @@
 First we need to program the Spartan Edge Acceelerator Board (SEA-Board) and create a SD-Card for the config file (default.bit)
 
 We start with the SD-Card:
-Take an empty SD Card and format it FAT32
+Take an empty micro-SD Card and format it FAT32
 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/SDCard.JPG)
 
