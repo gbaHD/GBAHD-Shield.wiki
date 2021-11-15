@@ -1,6 +1,6 @@
 # Preparing the SD-Card
 
-First we need to program the Spartan Edge Acceelerator Board (SEA-Board) and create a SD-Card for the config file (default.bit)
+First we need to program the Spartan Edge Acceelerator Board (SEA-Board) and create a micro-SD-Card for the config file (default.bit)
 
 We start with the SD-Card:
 Take an empty micro-SD Card and format it FAT32
