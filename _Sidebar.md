@@ -12,6 +12,7 @@ User Manual
   * [Setup Guide OGBA with the Flex](Setup-Guide-OGBA-flex)
   * [Setup Guide GBA-SP](Setup-Guide-GBASP)
   * [Setup Guide GBA-SP with the Flex](Setup-Guide-GBASP-flex)
+  * [Broken CP2102 on the SEA - what now?](broken-cp2102-on-sea)
   * [Nice to know / Misc](nicetoknowmisc)
   * [jotheripppers OGBA Case](OGBA-Case)
   * [jotheripppers SP Case](SP-Case)
