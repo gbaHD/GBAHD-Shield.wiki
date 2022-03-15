@@ -22,7 +22,8 @@ It has the following features.
 - Has a high-side switch for GBA power controls (IGR).
 - Optional Flex-Cable to solder on the the CPU of the GBA and the GBASP
 - Unused ATMEGA-Pins are broken out as testpoints on the top and bottom side for future features.
-In cooperation with bbsan the featureset of the Shield has been expanded. The new features are:
+
+In cooperation with bbsan2k the featureset of the Shield has been expanded. The new features are:
 
 - Update of the ATMEGA Firmwre over the ESP32
 - Bluetooth-Controller Support
