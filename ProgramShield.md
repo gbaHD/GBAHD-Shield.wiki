@@ -37,7 +37,7 @@ You can simply use jumper wires from the Arduino onto the Shield ISCP header or 
 Now download the newest TWI-Firmware for the gbaHD-Shield from this GitHub-Repo: [twiboot](https://github.com/ManCloud/twiboot/releases) and choose the correct firmware for your ATMEGA.
 
 
-Open the .hex-File with AVRDUDES and set the config accordingly to this screenshots.
+Open the .hex-File with AVRDUDESS and set the config accordingly to this screenshots.
 
 Remember to use the correct programmer e.g. "Atmel AVR ISP" and the correct COM-Port. As Baud rate use 19200 accordingly to your programmer.
 
