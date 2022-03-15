@@ -1,6 +1,6 @@
 # Preparing the SD-Card
 
-First we need to program the Spartan Edge Acceelerator Board (SEA-Board) and create a micro-SD-Card for the config file (default.bit)
+First we need to program the SEA-Board
 
 We start with the SD-Card:
 Take an empty micro-SD Card and format it FAT32
@@ -19,35 +19,47 @@ Remove the SD Card from your computer and put it into the SEA-Boards SD Card slo
 
 # Programming the Spartan Edge Board
 ## Windows Setup
-Step 1: 
+### Step 1:
+Create an empty folder on your desktop e.g. for all the following files.
 Download the newest release of the SEA Firmware from here
 [gbaHD-Shield Releases](https://github.com/ManCloud/GBAHD-Shield/releases)
 
-Step 2: 
+Download the following files and put it into the folder you've just created on your desktop:
+* gbaHD-avr.bin
+* gbaHD-esp32-bootloader.bin
+* gbaHD-esp32.bin
+* gbaHD-partition-table.bin
+* gbaHD-spiffs.bin
+
+### Step 2: 
+
 Download the newest esptool from: 
 [esptool releases](https://github.com/espressif/esptool/releases)
-And choose the correct operatingsystem for your needs.
 
-Step 3:
+and choose the correct operatingsystem for your needs. Extract it into the same folder on your desktop
+
+### Step 3:
 Connect your SEA Board over USB-C with your computer
 
-Step 4:
+### Step 4:
 Check your DeviceManager and look for the COMPort the SEA-Board has occupied:
 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/00b09ed67b0e785283d43f26003ca7144b8fed3d/static/wiki/devicemanager.png)
 
-Step 5:
-Put all firmware files in the esptool-folder and open a CMD-Shell in that folder:
+### Step 5:
+open a CMD-Shell in that folder:
+
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/695b8c40883c89ac43a4e76356956c4c10935db4/static/wiki/esptool-windows.png)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/5f5893d1f9ca9bf091b25506631da4b911bd3435/static/wiki/esptool-windows1.png)
 
-Step 6:
+### Step 6:
 Now we need to upload the firmware to the SEA Board with the esptool.exe - this string is an example to do that. Turn the SEA Board on and execute the command.
 
 ```
-esptool.exe --chip esp32 -p PUTYOURCOMPORTNUMBERHERE -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x1000 gbaHD-esp32-bootloader.bin 0x10000 gbaHD-esp32.bin 0x8000 gbaHD-partition-table.bin 0x290000 gbaHD-spiffs.bin
+esptool.exe --chip esp32 -p <<COM4 e.g.>> -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x1000 gbaHD-esp32-bootloader.bin 0x10000 gbaHD-esp32.bin 0x8000 gbaHD-partition-table.bin 0x290000 gbaHD-spiffs.bin
 ```
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/54b80f1996eea902ef049a53489c29da937965fd/static/wiki/esptool-upload.png)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/56a3ca68b3b5e1a779d33add0699d798512786eb/static/wiki/sea_bootbutton.png)
 
 The ESP is now programmed - at this point every new firmware updates comes via OTA.
 
