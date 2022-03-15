@@ -76,11 +76,6 @@ You need to solder header onto the SEA-Board - 2x 10 Pin, 2x 8 Pin, 1x 6 Pin
 In that case you'll need to solder the header-pins to the gbaHD-Shield 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/3e6fa44967859720217415d62e0ae1e8fdc98627/static/wiki/shield_with_pins.jpg)
 
-As an alternative you can solder the header-pins to the SEA-Board and the header to the gbaHD-Shield - 2x 10 Pin, 2x 8 Pin, 1x 6 Pin
-![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_w_pins.jpg)
-![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_w_pins_soldered.jpg)
-
-
 Solder a jumper on the underside of the SEA-Board to Provide 3,3v to the FPGA-Pins (The shield uses these pins for 3.3v and 5v)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_3v3_jumper_unpopulated.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/spartan_3v3_jumper_poplulated.jpg)
