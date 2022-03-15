@@ -53,7 +53,7 @@ open a CMD-Shell in that folder:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/5f5893d1f9ca9bf091b25506631da4b911bd3435/static/wiki/esptool-windows1.png)
 
 ### Step 6:
-Now we need to upload the firmware to the SEA Board with the esptool.exe - this string is an example to do that. Turn the SEA Board on and execute the command.
+Now we need to upload the firmware to the SEA Board with the esptool.exe - this string is an example to do that. Turn the SEA Board on (either with its normal power switch or your case-switch and execute the command.
 
 ```
 esptool.exe --chip esp32 -p <<COM4 e.g.>> -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x1000 gbaHD-esp32-bootloader.bin 0x10000 gbaHD-esp32.bin 0x8000 gbaHD-partition-table.bin 0x290000 gbaHD-spiffs.bin
