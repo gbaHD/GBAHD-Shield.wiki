@@ -7,6 +7,8 @@ First we start with the two additional wires for the TWI-Bootloader:
 ![](https://github.com/ManCloud/gbahd-shield.private/blob/acfca33ce61517bf9e35b2db624399337296d981/static/wiki/shied_twi_wires_kicad.png)
 ![](https://github.com/ManCloud/gbahd-shield.private/blob/acfca33ce61517bf9e35b2db624399337296d981/static/wiki/shied_twi-wires_board.jpg)
 
+You don't need to lift the PIN on the ATMEGA - simply solder onto it.
+
 Now we program the new TWI-Firmware to the ATMEGA
 [Program the gbaHD-Shield](https://github.com/ManCloud/GBAHD-Shield/wiki/ProgramShield)
 
