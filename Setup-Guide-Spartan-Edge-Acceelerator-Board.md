@@ -61,7 +61,7 @@ esptool.exe --chip esp32 -p <<COM4 e.g.>> -b 460800 --before=default_reset --aft
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/54b80f1996eea902ef049a53489c29da937965fd/static/wiki/esptool-upload.png)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/56a3ca68b3b5e1a779d33add0699d798512786eb/static/wiki/sea_bootbutton.png)
 
-The ESP is now programmed - at this point every new firmware updates comes via OTA.
+The ESP is now programmed - at this point every new firmware updates comes via OTA - you can disconnect the SEA Board from your computer.
 
 ## # Mac-Setup
 It's also possible for our Mac Users to perform this ;)
