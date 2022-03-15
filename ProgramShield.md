@@ -34,7 +34,7 @@ The ISCP Pins from the Nano e.g.:
 You can simply use jumper wires from the Arduino onto the Shield ISCP header or use a breadboard.
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/3e09c12ea7a878daa3fd2b6885c54c415ad23e7c/static/wiki/breadboard_programing.jpg)
 
-Now download the newest TWI-Firmware for the gbaHD-Shield from this GitHub-Repo: [twiboot](https://github.com/ManCloud/twiboot/releases) and choose the correct firmware for your ATMEGA.
+Now download the newest TWI-Firmware for the gbaHD-Shield from this GitHub-Repo: [twiboot](https://github.com/ManCloud/twiboot/releases), and choose the correct firmware for your ATMEGA. At this point you have to connect your Arduino Nano with your PC and start AVRDUDESS.
 
 
 Open the .hex-File with AVRDUDESS and set the config accordingly to this screenshots.
