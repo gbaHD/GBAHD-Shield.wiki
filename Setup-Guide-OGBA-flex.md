@@ -1,6 +1,8 @@
 The Flex makes the install on the one hand much quicker but also a bit harder, since the flex has to be soldered directly to the CPU pins and this pitch is very small.
 But on the other hand you don't have to solder all these wires to the testpoints on the board which saves you a lot of time.
 
+### Disclaimer: We've ordered the Flex-Cable from OSHpark and had mixed results with broken traces, bridges halfcut vias etc. Use them at your own risk and accept the fact, that you had to fix them yourself.
+
 First solder on the 16pin ffc connector to the flex-cable:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/2898bdc746f415faa7c1b4f1a55ea9574a98d69b/static/wiki/ogba-flex_16pin.JPG)
 
