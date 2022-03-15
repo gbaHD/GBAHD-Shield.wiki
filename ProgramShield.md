@@ -34,28 +34,19 @@ The ISCP Pins from the Nano e.g.:
 You can simply use jumper wires from the Arduino onto the Shield ISCP header or use a breadboard.
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/3e09c12ea7a878daa3fd2b6885c54c415ad23e7c/static/wiki/breadboard_programing.jpg)
 
-Now download the newest TWI-Firmware for the gbaHD-Shield from this GitHub-Repo:
+Now download the newest TWI-Firmware for the gbaHD-Shield from this GitHub-Repo: [twiboot](https://github.com/ManCloud/twiboot/releases) and choose the correct firmware for your ATMEGA.
 
 
-As Board use Arduino Pro or Pro Mini, 3.3v 8 MHz and as Programmer "Arduino as ISP"
+Open the .hex-File with AVRDUDES and set the config accordingly to this screenshots.
 
-![](https://github.com/ManCloud/GBAHD-Shield/blob/3e09c12ea7a878daa3fd2b6885c54c415ad23e7c/static/wiki/arduinoide_shield.jpg)
+Remember to use the correct programmer e.g. "Atmel AVR ISP" and the correct COM-Port. As Baud rate use 19200 accordingly to your programmer.
 
-Now we can Upload the Sketch by using "Sketch -> Upload Using Programmer":
+* ATMEGA168p
 
-![](https://github.com/ManCloud/GBAHD-Shield/blob/3e09c12ea7a878daa3fd2b6885c54c415ad23e7c/static/wiki/arduinoide_shield_upload_w_programmer.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/ac7ae58e55a8123dc108d324c94352dcf0070b71/static/wiki/168p_w_fuses.png)
 
-** NOTE: When you get errors when you upload it please check your wiring.**
+* ATMEGA328p
 
-When the upload was successful we have to check the fuses from the Atmega328p. You can use the program "ARVDUDESS" e.g.
-As programmer use "Atmel AVR ISP" and the correct COM-Port. As Baud rate use 19200.
+![](https://github.com/ManCloud/GBAHD-Shield/blob/ac7ae58e55a8123dc108d324c94352dcf0070b71/static/wiki/328p_w_fuses.png)
 
-
-![](https://github.com/ManCloud/GBAHD-Shield/blob/3e09c12ea7a878daa3fd2b6885c54c415ad23e7c/static/wiki/avrdude_fuses_w_website.JPG)
-
-WE have to check, that the MSU was read out corretly - for that click on "detect".
-After that we read the fuses from the Atmega Chip and set the correct ones from the GitHub.
-
-(These are L: 0xE2 H: 0xD9 E: 0xFF)
-
-Type them in, make sure "Set fuses" is set and klick on Write.
+AVRDUDES verifys the programming but if you're curious you can do it again ;)
