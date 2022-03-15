@@ -34,7 +34,8 @@ The ISCP Pins from the Nano e.g.:
 You can simply use jumper wires from the Arduino onto the Shield ISCP header or use a breadboard.
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/3e09c12ea7a878daa3fd2b6885c54c415ad23e7c/static/wiki/breadboard_programing.jpg)
 
-Now download the newest Firmware from this GitHub and open the .ino-File.
+Now download the newest TWI-Firmware for the gbaHD-Shield from this GitHub-Repo:
+
 
 As Board use Arduino Pro or Pro Mini, 3.3v 8 MHz and as Programmer "Arduino as ISP"
 
