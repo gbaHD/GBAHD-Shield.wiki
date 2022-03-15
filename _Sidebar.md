@@ -2,7 +2,8 @@
 
 User Manual
 ---
-  * [What you will need](How-to-Start-with-the-GBAHD-Shield)
+  * [How does it work?](How-does-it-work)
+  * [Where to start?](How-to-Start-with-the-GBAHD-Shield)
   * [Setup Guide Spartan Edge Board](Setup-Guide-Spartan-Edge-Acceelerator-Board)
   * [Setup Guide OGBA](Setup-Guide-OGBA)
   * [Setup Guide GBA-SP](Setup-Guide-GBASP)
