@@ -9,7 +9,7 @@ User Manual
   * [Setup Guide OGBA](Setup-Guide-OGBA)
   * [Setup Guide GBA-SP](Setup-Guide-GBASP)
   * [Build the Board](BuildShield)
-  * [Program the Board](ProgramShield)
+  * [Program the gbaHD-Shield](ProgramShield)
   * [Nice to know / Misc](nicetoknowmisc)
   * [jotheripppers OGBA Case](OGBA-Case)
   * [jotheripppers SP Case](SP-Case)
