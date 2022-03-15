@@ -18,7 +18,7 @@ and in this file you put your wifi ssid and password
 Remove the SD Card from your computer and put it into the SEA-Boards SD Card slot
 
 # Programming the Spartan Edge Board
-
+## Windows Setup
 Step 1: 
 Download the newest release of the SEA Firmware from here
 [gbaHD-Shield Releases](https://github.com/ManCloud/GBAHD-Shield/releases)
@@ -42,7 +42,6 @@ Put all firmware files in the esptool-folder and open a CMD-Shell in that folder
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/5f5893d1f9ca9bf091b25506631da4b911bd3435/static/wiki/esptool-windows1.png)
 
 Step 6:
-## Windows Setup
 Now we need to upload the firmware to the SEA Board with the esptool.exe - this string is an example to do that. Turn the SEA Board on and execute the command.
 
 ```
