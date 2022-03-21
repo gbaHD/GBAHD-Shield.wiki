@@ -10,3 +10,8 @@ If an Update is available you'll be able to install it over the air.
 
 The WebUI also detects, when the ESP32 and the gbaHD-Shield are communicating with eachother as shown in the Screenshot under "Detected: Yes"
 
+* BT Pairing:
+The ESP32 is always in PairingMode - you can disable Bluetooth in the WebUI.
+To Pair your Controller turn on the gbaHD with the newest Software, Put your preferred controller in Pairingmode (refer to the manufacturer manual how to do that). After a few seconds the controller should be paired - you can check the serial monitor on the webui for any errors.
+
+Switch / X-Input-Mode works best!
