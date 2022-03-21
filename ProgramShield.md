@@ -43,10 +43,10 @@ Remember to use the correct programmer e.g. "Atmel AVR ISP" and the correct COM-
 
 * ATMEGA168p
 
-![](https://github.com/ManCloud/GBAHD-Shield/blob/ac7ae58e55a8123dc108d324c94352dcf0070b71/static/wiki/168p_w_fuses.png)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/3ef195a852af1d6bda168ad196f279a70815fc15/static/wiki/168p_w_fuses.png)
 
 * ATMEGA328p
 
-![](https://github.com/ManCloud/GBAHD-Shield/blob/ac7ae58e55a8123dc108d324c94352dcf0070b71/static/wiki/328p_w_fuses.png)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/3ef195a852af1d6bda168ad196f279a70815fc15/static/wiki/328p_w_fuses.png)
 
 AVRDUDES verifys the programming but if you're curious you can do it again ;)
