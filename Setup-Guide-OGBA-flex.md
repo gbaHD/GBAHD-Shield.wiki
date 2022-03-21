@@ -6,12 +6,13 @@ But on the other hand you don't have to solder all these wires to the testpoints
 First solder on the 16pin ffc connector to the flex-cable:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/2898bdc746f415faa7c1b4f1a55ea9574a98d69b/static/wiki/ogba-flex_16pin.JPG)
 
+Then you need to remove the resistor **R5** from the OGBA Mainboard, since it's in the way of the flex cable. Don't loose it, you'll need to add it onto the flex on the **R1-Pad**
 
 Then align the flex with the CPU Pin - make sure it's aligned directly against the pins:
-![](https://github.com/ManCloud/GBAHD-Shield/blob/2898bdc746f415faa7c1b4f1a55ea9574a98d69b/static/wiki/sp-flex_aligned.jpg)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/e744ee03ae18b033ddf7c8d22f249761ef528d8b/static/wiki/ogba_flex_aligned.JPG)
 
 
 Solder with a lot of flux and only a litle bit of solder.
-![](https://github.com/ManCloud/GBAHD-Shield/blob/2898bdc746f415faa7c1b4f1a55ea9574a98d69b/static/wiki/sp-flex_soldered.JPG)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/e744ee03ae18b033ddf7c8d22f249761ef528d8b/static/wiki/ogba-flex_soldered.JPG)
 
 After you've soldered the flex in you should check for shorts between the pins and from the flex-connector to the CPU
