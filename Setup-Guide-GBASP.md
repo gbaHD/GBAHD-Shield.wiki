@@ -13,7 +13,9 @@ On some crystals you can take the lid of and remove the components from the insi
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f77a1f85b0cdf958e457c0a3c7032e61dc9f0ef6/static/wiki/case_sp/sp_charging-port-removed.jpg)
 * desolder the volume-slider with hot air e.g.(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f77a1f85b0cdf958e457c0a3c7032e61dc9f0ef6/static/wiki/case_sp/sp_volumeslider_removed.jpg)
-* bridge the P35-Testpoint to GND to enable the 3.5mm audio output(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
+* bridge these pins on the chargingport to enable 3.5mm audio output(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/e744ee03ae18b033ddf7c8d22f249761ef528d8b/static/wiki/enable_35mm_sound_sp.jpg)
+* ALTERNATIVE: bridge the P35-Testpoint to GND to enable the 3.5mm audio output(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/634654185879fcbda60d06f37ea7861997ab5249/static/wiki/case_sp/p35-gnd-audio.jpg)
 * optional but recommended: get an Power-Cleaner Board:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/50c71a9cefbded3aac489179471b33487fdef572/static/wiki/case_sp/sp_power-cleaner.jpg)
