@@ -12,7 +12,7 @@ and in this file you put your wifi ssid and password
 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/e904f8168e2bf12bc6f35a35ef23ecc597af0891/static/wiki/sdcard_wificfg_1.png)
 
-Remove the SD Card from your computer and put it into the SEA-Boards SD Card slot
+Remove the SD Card from your computer and put it aside. You'll need to put into the SEA-Boards SD Card slot after programing it.
 
 # Programming the Spartan Edge Board
 ## Windows Setup
