@@ -3,6 +3,7 @@ If you have an existing gbaHD setup with an gbaHD-Shield (v20210406 or newer) yo
 * program the new TWI-Firmware onto the ATMEGA
 * program the ESP32 of the SEA Board with the new firmware and create the wifi.cfg
 
+***
 First we start with the two additional wires for the TWI-Bootloader.
 You don't need to lift the PIN on the ATMEGA - simply solder onto it.
 
