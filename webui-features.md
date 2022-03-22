@@ -20,7 +20,7 @@ You can trigger this by opening the Log-Page in a seperate tab and click "Reboot
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/master/static/wiki/gbahd_webui_log.png)
 
 * Under Settings you can enable / disable the Bluetooth-function of the ESP32 if you prefer to play with wired controllers / 8BitDo-Receivers.
-If an wired controller or an 8BitDo-Receiver is connected to the shield the Bluetoothfunction is disabled, but you can still pair the controller with the ESP32, even if you can't use it.
+If an Controller over BT is connected the wired controller or an 8BitDo-Receiver is disabled.
 
 * You can also select your preferred bitstream (720p, 1080p) and change the button mapping for controllers that are connected directly over bluetooth with the gbaHD
 
