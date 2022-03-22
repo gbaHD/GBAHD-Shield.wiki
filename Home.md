@@ -37,4 +37,6 @@ In cooperation with bbsan2k the featureset of the Shield has been expanded. The 
 ![PCB Under-Side](https://github.com/ManCloud/GBAHD-Shield/blob/882f5c99487bf52e93b4eac382d0cb8268d79a21/static/wiki/shield_underside.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/6260bc69a3627cc4012699e6836e5e9cea4fd006/static/wiki/webui.png)
 
+You find us at our Discord at [TheNewRetro](https://discord.gg/SukTqJam2a)
+
 ********
