@@ -17,5 +17,5 @@ Solder with a lot of flux and only a litle bit of solder.
 
 After you've soldered the flex in you should check for shorts between the pins and from the flex-connector to the CPU
 
-Solder B+ and G from the flex to the VCC and GND points on the OGBA
+Solder B+ and G from the flex to the BT+ and BT- points on the OGBA
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/e7f7bbe91c44b5277c413cfb2907c70aa3a95809/static/wiki/ogba_vcc_gnd_.jpg)
