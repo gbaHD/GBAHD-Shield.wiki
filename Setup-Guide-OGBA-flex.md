@@ -19,3 +19,6 @@ After you've soldered the flex in you should check for shorts between the pins a
 
 Solder B+ and G from the flex to the BT+ and BT- points on the OGBA
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/e7f7bbe91c44b5277c413cfb2907c70aa3a95809/static/wiki/ogba_vcc_gnd_.jpg)
+
+desolder the power-button and bridge the the pins to have it power on the whole time (optional)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/ogba_fixed-power.jpg)
