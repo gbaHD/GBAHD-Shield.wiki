@@ -8,7 +8,7 @@ We start with preparing the OGBA for the installation. There are optional and re
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_l-r-button.jpg)
 * desolder the power-button and bridge the the pins to have it power on the whole time (optional)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/ogba_fixed-power.jpg)
-* bridge the pins on the sound wheel to have it on 100% all the time (optional)
+* bridge the pins on the sound wheel to have it on 100% all the time (optional with the newest case-design)
 ![fixed_volume](https://github.com/ManCloud/GBAHD-Shield/blob/70e5c19cfad0b0e27b5a76708f956da42233bf67/static/wiki/ogba_volume_fixed.jpg)
 * recap the OGBA (optional)
 
@@ -17,8 +17,7 @@ We start with preparing the OGBA for the installation. There are optional and re
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/17c3bf1b3fb3eebb81f3fcab2655593934c8b302/static/wiki/ogba_testpoints.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/breakout.png)
 
-* Solder a 2.2KOhm resistor between Bat- and Bat+ - The OGBA needs to de energize tself when turning off.
-![](https://github.com/ManCloud/GBAHD-Shield/blob/cb96a0c907a5dbd0d695125e50a403333f6d2a9c/static/wiki/ogba_resistor_bat.JPG)
+
 
 When everything is hooked up you can connect the hookup board and the displayribbon with the flex cable with the Shield
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield.jpg)
@@ -35,8 +34,10 @@ Now you just have to set the PowerJumper on the Shield:
 After that put the shield onto the Spartan Board and start it up - you should get display output, sound and should be able to control the game with a snes controller
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/ogba_with_spartan_and_shield_1.jpg)
 
-# Revision specific Mods:
+# Revision specific Mods (with the newest Shield-Revision not needed anymore):
 - AGB-CPU-03 - 2.2K Resistor in the clock-line, when the Power-Switch has been removed bridge the Off-Pins and solder the VCC-Pin directly:
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/713e92f47252d0559d5ac367f946a14a4a73bd60/static/wiki/agb-cpu-03_fixes.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/713e92f47252d0559d5ac367f946a14a4a73bd60/static/wiki/agb_cpu_03_clock-res.jpg)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/713e92f47252d0559d5ac367f946a14a4a73bd60/static/wiki/agb-cpu-03_power.jpg)
+* Solder a 2.2KOhm resistor between Bat- and Bat+ - The OGBA needs to de energize tself when turning off.
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cb96a0c907a5dbd0d695125e50a403333f6d2a9c/static/wiki/ogba_resistor_bat.JPG)
