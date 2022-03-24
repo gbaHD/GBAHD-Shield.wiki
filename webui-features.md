@@ -14,7 +14,7 @@ If an Update is available you'll be able to install it over the air.
 
 * The WebUI also detects, when the ESP32 and the gbaHD-Shield are communicating with eachother as shown in the Screenshot under "Detected: Yes"
 
-* Under Log you get the statuslog of the ESP and the applications on it (BlueRetro, Shield status etc.)
+* Under Log you get the statuslog of the ESP and the applications on it (BluePad32, Shield status etc.)
 You can trigger this by opening the Log-Page in a seperate tab and click "Reboot" on bottom of the Status-Page
 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/master/static/wiki/gbahd_webui_log.png)
