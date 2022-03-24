@@ -1,19 +1,3 @@
-# Preparing the SD-Card
-
-Take an empty micro-SD Card and format it FAT32
-
-![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/SDCard.JPG)
-
-In the root-directory of the sd card we need to create a config file called "wifi.cfg". Make sure the file extension is .cfg and not .cfg.txt or something like this.
-
-![](https://github.com/ManCloud/GBAHD-Shield/blob/e904f8168e2bf12bc6f35a35ef23ecc597af0891/static/wiki/sdcard_wificfg.png) 
-
-and in this file you put your wifi ssid and password
-
-![](https://github.com/ManCloud/GBAHD-Shield/blob/e904f8168e2bf12bc6f35a35ef23ecc597af0891/static/wiki/sdcard_wificfg_1.png)
-
-Remove the SD Card from your computer and put it aside. You'll need to put into the SEA-Boards SD Card slot after programing it.
-
 # Programming the Spartan Edge Board
 ## Windows Setup
 ### Step 1:
@@ -42,6 +26,9 @@ Connect your SEA Board over USB-C with your computer
 Check your DeviceManager and look for the COMPort the SEA-Board has occupied:
 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/00b09ed67b0e785283d43f26003ca7144b8fed3d/static/wiki/devicemanager.png)
+
+If the SEA Board is not recognized correctly you'll need to install the CP2102-Driver:
+[Troubleshooting](https://github.com/ManCloud/GBAHD-Shield/wiki/Setup-Guide-Spartan-Edge-Acceelerator-Board/_edit#tips-when-you-have-problems-uploading-the-firmware-onto-the-spartan-edge)
 
 ### Step 5:
 open a CMD-Shell in that folder:
@@ -77,6 +64,21 @@ brew install esptool
 ```
 esptool.py esp32 -p <<PORT>>> -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x1000 gbaHD-esp32-bootloader.bin 0x10000 gbaHD-esp32.bin 0x8000 gbaHD-partition-table.bin 0x290000 gbaHD-spiffs.bin
 ```
+# Preparing the SD-Card
+
+Take an empty micro-SD Card and format it FAT32
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/cc830ae1931fbd4a9b2e3a5be9257601f796c416/static/wiki/SDCard.JPG)
+
+In the root-directory of the sd card we need to create a config file called "wifi.cfg". Make sure the file extension is .cfg and not .cfg.txt or something like this.
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/e904f8168e2bf12bc6f35a35ef23ecc597af0891/static/wiki/sdcard_wificfg.png) 
+
+and in this file you put your wifi ssid and password
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/e904f8168e2bf12bc6f35a35ef23ecc597af0891/static/wiki/sdcard_wificfg_1.png)
+
+Remove the SD Card from your computer and put it into the programmed SEA Board.
 
 # Preparing the Spartan Edge Board
 
