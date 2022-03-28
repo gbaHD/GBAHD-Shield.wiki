@@ -6,7 +6,7 @@ To start this project you'll need some things:
 * the flex cables for hooking up the OGBA / GBA-SP to the Shield
 * an Arduino Nano e.g. to update / program the gbaHD-Shields firmware
 * as an alternative to the Arduino Nano a USBASP works also fine to update / program the gbaHD-Shields firmware
-* a good stable PowerSupply providing 5v - 1A should work but more is always better :)
+* a good stable PowerSupply providing 5v - 1A should work but more Amps are always better :)
 
 
 ### Spartan Edge Accelerator Board
