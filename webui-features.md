@@ -6,6 +6,9 @@ If an Update is available you'll be able to install it over the air.
 
 * The SEA Board has not the stronges WiFi - place your gbaHD near to your Router to update it. Otherwise use the offline-Update (https://github.com/ManCloud/GBAHD-Shield/wiki/nicetoknowmisc)
 
+* To access the WebUI you open http://gbahd.local with your browser.
+If it doesn't show up check your router for the gbaHD device in the devices list and try the ip that it had got from the DHCP Server of your router.
+
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/529e617b2526ed1d93c13b376bea7f2cf988f82b/static/wiki/gbahd_webui_startpage.png)
 
 * If an Update is available you'll see it in the ESP-Application-section.
