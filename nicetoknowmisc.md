@@ -14,5 +14,6 @@ spiffs.bin      | ESP32 data partition
 The Shield performs its IGR by pressing: R | L | START | SELECT
 
 The OSD combo is: UP | R | L | SELECT
+
 Leaving the OSD: Start
 
