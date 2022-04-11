@@ -1,4 +1,44 @@
 # Programming the Spartan Edge Board
+## Chrome-Based browser Setup
+### Step 1:
+Connect the SEA Board via USB-C to your PC and open [https://gbahd.github.io/](https://gbahd.github.io/) in an Chrome based browser.
+![](https://github.com/ManCloud/GBAHD-Shield/blob/48f8e06b37522413f833a8ab4a523cd8bcbb4ec3/static/wiki/gbahd_io_1.png)
+
+### Step 2:
+Click on "connect"
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/48f8e06b37522413f833a8ab4a523cd8bcbb4ec3/static/wiki/gbahd_io_2.png)
+
+Select you SEA Board and click "connect" - if no device is shown head over to [Tips when you have problems uploading the firmware onto the Spartan Edge](https://github.com/ManCloud/GBAHD-Shield/wiki/Setup-Guide-Spartan-Edge-Acceelerator-Board#tips-when-you-have-problems-uploading-the-firmware-onto-the-spartan-edge)
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_3.png)
+
+After the SEA Board is connected click on "Install GBAHD"
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_4.png)
+
+Click "next" - optionally you can toggle the "Erase device" button"
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_5.png)
+
+Click "INSTALL"
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_6.png)
+
+If you get this error message click "back", hold your boot-button on your SEA Board and repeat the steps from clicking "install"
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_7.png)
+![](https://raw.githubusercontent.com/ManCloud/GBAHD-Shield/56a3ca68b3b5e1a779d33add0699d798512786eb/static/wiki/sea_bootbutton.png)
+
+The installation starts and will take about two minutes.
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_8.png)
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_9.png)
+
+Congratulations! your SEA Board is programmed - head over to [Prepare your SD Card](https://github.com/ManCloud/GBAHD-Shield/wiki/Setup-Guide-Spartan-Edge-Acceelerator-Board/_edit#preparing-the-sd-card)
+
+![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_10.png)
+
+
 ## Windows Setup
 ### Step 1:
 Create an empty folder on your desktop e.g. for all the following files.
