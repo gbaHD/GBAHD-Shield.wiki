@@ -34,7 +34,7 @@ The installation starts and will take about two minutes.
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_8.png)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_9.png)
 
-Congratulations! your SEA Board is programmed - head over to [Prepare your SD Card](https://github.com/ManCloud/GBAHD-Shield/wiki/Setup-Guide-Spartan-Edge-Acceelerator-Board/_edit#preparing-the-sd-card)
+Congratulations! your SEA Board is programmed - head over to [Prepare your SD Card](https://github.com/ManCloud/GBAHD-Shield/wiki/Setup-Guide-Spartan-Edge-Acceelerator-Board/#preparing-the-sd-card)
 
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/6f16c82c78b016b9998516fe4f951eca9ead8f5b/static/wiki/gbahd_io_10.png)
 
