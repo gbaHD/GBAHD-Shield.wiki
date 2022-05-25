@@ -11,8 +11,10 @@ On some crystals you can take the lid of and remove the components from the insi
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/9b2a449fd0c93477931a09d4604e92aa468dccc5/static/wiki/sp_l_r_removed.jpg)
 * desolder the charging port with hot air e.g.(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f77a1f85b0cdf958e457c0a3c7032e61dc9f0ef6/static/wiki/case_sp/sp_charging-port-removed.jpg)
-* desolder the volume-slider with hot air e.g.(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
+* you can desolder the volume-slider with hot air e.g. or cut the plastic slider flush with the board.(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/f77a1f85b0cdf958e457c0a3c7032e61dc9f0ef6/static/wiki/case_sp/sp_volumeslider_removed.jpg)
+* when you choose to desolder it you need to bridge pin 1 and 2 to get full audio volume.
+![](https://github.com/gbaHD/GBAHD-Shield/blob/a97da8384033e9c850f1630112b39c3c90ea4957/static/wiki/sp_audiobridge2.jpg)
 * bridge these pins on the chargingport to enable 3.5mm audio output(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
 ![](https://github.com/ManCloud/GBAHD-Shield/blob/e744ee03ae18b033ddf7c8d22f249761ef528d8b/static/wiki/enable_35mm_sound_sp.jpg)
 * ALTERNATIVE: bridge the P35-Testpoint to GND to enable the 3.5mm audio output(required when using the 3d printed Case from jotheripper, otherwise optional / not needed)
