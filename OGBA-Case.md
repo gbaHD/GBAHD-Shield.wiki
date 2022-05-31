@@ -3,9 +3,9 @@ You'll find them on PrusaPrinter.org with all the needed extras e.g. switches et
 
 [OGBA Case on Printables.org](https://www.prusaprinters.org/prints/145734-ogba-case-v2-for-manclouds-gbahd-shield)
 
-**Before you begin check the [Setup Guide OGBA](Setup-Guide-OGBA) site with it's optional steps when using this case!**
-**This guide only shows the dry-run of putting the case together, since there are videos out there coverying the whole process**
-**You need to desolder the Powerswitch from the SEA-Board**
+* **Before you begin check the [Setup Guide OGBA](Setup-Guide-OGBA) site with it's optional steps when using this case!**
+* **This guide only shows the dry-run of putting the case together, since there are videos out there coverying the whole process**
+* **You need to desolder the Powerswitch from the SEA-Board**
 
 
 Start preparing the switches:
