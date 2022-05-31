@@ -5,7 +5,7 @@ You'll find them on PrusaPrinter.org with all the needed extras e.g. switches et
 
 * **Before you begin check the [Setup Guide OGBA](Setup-Guide-OGBA) site with it's optional steps when using this case!**
 * **This guide only shows the dry-run of putting the case together, since there are videos out there coverying the whole process**
-* **You need to desolder the Powerswitch from the SEA-Board**
+* **You need to desolder the Powerswitch from the SEA-Board in order to fit it into the case**
 
 
 Start preparing the switches:
