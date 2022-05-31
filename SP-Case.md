@@ -1,11 +1,13 @@
 jotheripper has done an amazing job in designing this cases.
 You'll find them on thingiverse with all the needed extras e.g. switches etc.
 
-[SP Case on Thingiverse](https://www.thingiverse.com/thing:4845953)
+[SP Case on Printables.com](https://www.printables.com/de/model/145881-gba-sp-case-for-manclouds-gbahd-shield)
 
-**Before you begin check the [Setup Guide GBA-SP](Setup-Guide-GBASP) site with it's optional steps when using this case!**
+* **Before you begin check the [Setup Guide GBA-SP](Setup-Guide-GBASP) site with it's optional steps when using this case!**
+* **You need to desolder the Powerswitch from the SEA-Board in order to fit it into the case**
 
 jotheripper made an video, where he shows how to get the spartan in the case and close up the case.
+
 [![jotheripper's youtube video](https://img.youtube.com/vi/UxeKdN7L_SY/0.jpg)](https://www.youtube.com/watch?v=UxeKdN7L_SY)
 
 
